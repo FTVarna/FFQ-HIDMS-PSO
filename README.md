@@ -1,6 +1,6 @@
 # FFQ-HIDMS-PSO
 
-Fevzi Tugrul Varna and Phil Husbands. *HIDMS-PSO with Bio-inspired Fission-Fusion Behaviour and a Quorum Decision Mechanism*. 2021 IEEE Congress on Evolutionary Computation (CEC), pp. 1398–1405. [Read the article](https://doi.org/10.1109/CEC45853.2021.9504755).
+Fevzi Tugrul Varna and Phil Husbands. *HIDMS-PSO with Bio-inspired Fission-Fusion Behaviour and a Quorum Decision Mechanism*. 2021 IEEE Congress on Evolutionary Computation (CEC), pp. 1398–1405. Paper link: https://doi.org/10.1109/CEC45853.2021.9504755
 
 ## Quick start
 
